@@ -5,7 +5,7 @@ Classify 15,000 test ships (Bay of Bengal) into 18 behaviour labels from AIS pin
 ## Pipeline (run order)
 
 All scripts read the competition data from `$DF_DATA` (folder with `train_pings.parquet`, `test_pings.parquet`, `unlabelled_pings.parquet`, `train_labels.csv`, side tables). `notebooks/run_all.ipynb` runs every step in Colab (GPU).
-
+Note: files were uploaded flat. Before running, put the .py files in a folder named src/, and folds.csv and the two blend_*_params.json files in configs/. Or just drop the src/ and configs/ prefixes from the commands below.
 | Step | Command | Output |
 |---|---|---|
 | 1. Features | `python src/build_features.py --out work` | `work/feats_v2_*.parquet`, `work/extra_test.parquet` |
